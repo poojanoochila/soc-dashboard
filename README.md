@@ -226,4 +226,4 @@ docker compose down -v
 | admin | siem_admin_password | admin |
 | analyst | analyst123 | analyst |
 
-**Change these in `.env` before production use.**
+**Change these in `.env` befores use.**
